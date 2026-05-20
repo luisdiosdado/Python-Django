@@ -1,0 +1,19 @@
+# Crear variables
+
+nombre = "Ana"
+edad = 20
+altura = 1.68
+estudia = True
+
+# Mostrar valores
+print("Nombre:", nombre)
+print("Edad:", edad)
+print("Altura:", altura)
+print("¿Estudia?:", estudia)
+
+# Mostrar tipos de datos
+print("\nTipos de datos:")
+print("Tipo de nombre:", type(nombre))
+print("Tipo de edad:", type(edad))
+print("Tipo de altura:", type(altura))
+print("Tipo de estudia:", type(estudia))
